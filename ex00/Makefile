@@ -19,10 +19,6 @@ $(OBJDIR)/main.o: src/main.cpp
 	@mkdir -p $(OBJDIR)
 	$(CXX) $(CXXFLAGS) -c src/main.cpp -o $(OBJDIR)/main.o
 
-# $(OBJDIR)/Base.o: src/Base.cpp include/Base.hpp 
-# 	@mkdir -p $(OBJDIR)
-# 	$(CXX) $(CXXFLAGS) -c src/Base.cpp -o $(OBJDIR)/Base.o
-
 clean:
 	rm -rf $(OBJDIR) $(NAME)
 
