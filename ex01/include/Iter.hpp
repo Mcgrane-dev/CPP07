@@ -1,14 +1,17 @@
 #ifndef ITER_HPP
 #define ITER_HPP
 
-#include <string.h>
+#include <chrono>
+#include <string>
+#include <thread>
+#include <cstddef>
 #include <iostream>
 
-template<typename T>
+template<typename T, typename Function>
 
-void iter(T *array, const size_t len, void (*function)(T))
+void iter(T* array, const size_t len, Function function)
 {
-	for(size_t i = 0; i < len; i++)
+	for (size_t i = 0; i < len; ++i)
 	{
 		function(array[i]);
 	}
